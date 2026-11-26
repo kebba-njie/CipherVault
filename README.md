@@ -454,7 +454,6 @@ The project was developed incrementally, with changes tracked through Git to mai
 
 **Kebba Njie**
 
-CipherVault is an independent Java and cybersecurity learning project focused on applying secure programming concepts to a practical application.
 
 **GitHub Repository:**
 https://github.com/kebba-njie/CipherVault
